@@ -1,0 +1,126 @@
+
+
+<!DOCTYPE html>
+
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Contact</title>
+  
+  
+  
+  <style>
+    .nav {
+      display: flex;
+      gap: 10px;
+      font-size: 18px;
+    }
+
+    .nav-item::before {
+      content: "•";
+      margin-right: 5px;
+      color: black;
+    }
+
+    .nav a {
+      text-decoration: none;
+      color: black;
+      font-weight: bold;
+    }
+  footer {
+      text-align: center;
+      padding: 1rem;
+      background: #3c5e;
+      color: white;
+      margin-top: 3rem;
+  </style>
+</head>
+<body>
+
+  
+
+
+  
+  
+
+
+<style>
+body {background-image: url('school.jpg');}
+</style>
+
+<ul>
+  <nav class="navbar">
+              
+                <li><a href="Index.html">Home</a></li>
+                
+                <li><a href="Destinations.html">Destination</a></li>
+                <li><a href="About us.html">AboutUs</a></li>
+  </nav>
+    
+  
+              
+            </ul>
+
+
+<style>
+body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      background-color: #004080;
+      padding: 10px 30px;
+    }
+
+    .navbar a {
+      color: red;
+      padding: 14px 20px;
+      text-decoration: none;
+      text-align:center ;
+      font-weight: bold;
+    }
+
+    .navbar a:hover {
+      background-color: #003060;
+      border-radius: 4px;
+     
+    }
+  </style>
+  
+        
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="submitForm(event)">
+        <input type="text" id="name" placeholder="Your Name" required>
+      <input type="text" id="Surname" placeholder="Your Surname"required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      
+       </form>
+</section>
+  
+      <Style>
+      function submitForm(event) {
+    event.preventDefault();
+    const name = document.getElementById("name").value;
+    alert(`Thank you, ${name}! Your message has been sent.`);
+    document.querySelector("form").reset();
+}
+       </style>
+        
+           
+         <footer>
+    <p>&copy; 2025 Kolonyama Training Institute - Website by Seabata Maliba</p>
+           
+           <p>[malibaseabata39@gmail.com]</p>
+         </footer>
+ 
+      </body>
+   
+
+</html>
+
